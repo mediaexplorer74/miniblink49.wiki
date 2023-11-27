@@ -1,30 +1,30 @@
 # Readme (Eng.)
 
-# Introduction
+## Introduction
 Miniblink is a chromium-based browser control that can also be used to develop software (similar to electron). For more information, please refer to the official website <url>.
 
 blinkUI is a UI interface library based on blink, which only retains UI-related code, removes browser functions, and is only used to develop UI interfaces.
-Use web (js+HTML+CSS) to write the interface, and C++ to write the logic.Both the development efficiency of the web and the running speed of C++
+Use web (js+HTML+CSS) to write the interface, and C++ to write the logic. Both the development efficiency of the web and the running speed of C++
 
 Because blink is too coupled and has too much UI-independent code, I chose to crop and extract UI code from miniblink, and removed nodejs, and used C++ to develop logic instead, so that I can have the running speed of C++.
 
 This project is only used for technical research for the time being, and it only takes 1 to 2 weeks to cut and change, so there will be many details and bugs that have not been perfected. After the work is done, we will continue the open source project.
 
 
-# Feature
+## Feature
 -Extremely compact size
 -C++, C#, QT, MFC, Delphi and other language frameworks can all be combined with each other to reduce the risk to 0 (if this interface library cannot implement the function, you can use the native library to implement it)
 -Support Windows xp, npapi
 -HTML5 support, friendly to various front-end libraries, such as vue, etc.
 
 
-# Characteristics of future plans
+## Characteristics of future plans
 -Support TypeScript, which is more convenient for developing large-scale projects, and does not have the various historical burdens of js
 -Cross-PC platform
 -Cross-mobile platform
 
 
-# Technical selection: Why use web and C++ to write the interface?
+## Technical selection: Why use web and C++ to write the interface?
 ##1. Introduction to the reasons：
 -Separation of business logic from interface：
 js script does the interface, c++ does the logic.Changing the interface will not affect the logic, which greatly reduces the bug rate and improves maintenance efficiency.
@@ -88,7 +88,7 @@ Generally, writing gadgets has no performance requirements, I use js or python t
 
 The more complex and cool the interface, the more perverted the requirements, the more it can reflect the power of web functions and the advantages of development efficiency.
 
-# History lessons of other interface libraries
+## History lessons of other interface libraries
 ##1. Tencent's GF interface Library
 Basically only the QQ department is left to use, not even the WeChat department.
 At that time, it cost tens of millions of dollars, and it took a year to come up with it, and it was also extended to the whole company, but because there are very few documentation tutorials, it is difficult for people who don't understand the interface to get it done quickly when they encounter problems.，
